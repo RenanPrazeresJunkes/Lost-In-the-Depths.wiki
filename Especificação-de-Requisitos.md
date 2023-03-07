@@ -34,7 +34,8 @@ planejamento estratégico formatada em nove blocos, que permite desenvolver, dis
 modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de
 operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
-![image](https://user-images.githubusercontent.com/34254218/202481988-70fc3a2e-6d61-4add-ba7b-104ae497ce0d.png)
+
+![Modelo de Negócios](https://user-images.githubusercontent.com/34254218/223426775-1dcdb607-1242-4027-9d23-3d65fc6877d1.png)
 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
